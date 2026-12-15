@@ -60,6 +60,7 @@ See also: [Awesome NESdev](https://github.com/Scottcjn/awesome-nesdev).
 - [higan](https://github.com/higan-emu/higan) - byuu's accuracy- and preservation-focused multi-system emulator with a strong SNES core.
 - [ares](https://github.com/ares-emulator/ares) - Actively developed successor lineage to higan; accurate SNES emulation with a debugger.
 - [no$sns](https://problemkaputt.de/sns.htm) - nocash's SNES emulator/debugger with VRAM and memory monitoring tools (companion to fullsnes).
+- [Mulberry](https://github.com/0x000NULL/mulberry) - SNES and Super Famicom emulator in Rust for Windows, macOS and Linux; runs DSP-1, SA-1, S-DD1, SPC7110 and SuperFX games with no firmware dumps.
 
 ## Graphics Tools
 
